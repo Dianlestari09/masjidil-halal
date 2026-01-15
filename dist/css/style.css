@@ -1,0 +1,704 @@
+body {
+	background-color: #ddd;
+}
+
+.wrapper {
+	background-color: #ddd;
+}
+
+.main {
+	padding-top: 50px;
+}
+.navbar-top,
+.navbar-top .navbar-nav > li > a {
+	line-height: 20px;
+}
+
+#myCarousel .carousel-caption a {
+	color: #fff;
+	text-transform: uppercase;
+	font-weight: bold;
+}
+
+#myCarousel .carousel-caption {
+    left:0;
+	right:0;
+	bottom:0;
+	text-align:left;
+	padding:10px;
+	background:rgba(0,0,0,0.6);
+	text-shadow:none;
+}
+
+#myCarousel .list-group {
+	position:absolute;
+	top:0;
+	right:0;
+}
+#myCarousel .list-group-item {
+	border-radius:0px;
+	cursor:pointer;
+}
+#myCarousel .list-group .active,
+#myCarousel .list-group .active:hover {
+	background-color:#008000;
+	color: #fff;
+}
+
+#myCarousel .list-group-item:hover {
+	background-color: #E6E6E6;
+}
+
+.carousel > .carousel-inner > .item > img {
+	width: 100%;
+	height: 385px;
+}
+
+.carousel > .col-md-4 {
+	padding-right: 0;
+}
+
+@media (min-width: 992px) {
+	#myCarousel {padding-right:33.3333%;}
+	#myCarousel .carousel-controls {display:none;}
+}
+
+.navbar-top {
+	margin-bottom: 0;
+}
+
+.navbar-top > .container {
+	padding-left: 0;
+	padding-right: 0;
+}
+
+.navbar-form {
+	line-height: 20px;
+}
+
+.headline {
+	background-color: #008000;
+	margin: 0;
+	padding: 0 10px;
+	line-height: 50px;
+}
+
+.header {
+	height: 130px;
+}
+
+.header-wrapper {
+	background-color: #fff;
+}
+
+.header-wrapper > .container,
+.navbar-bottom > .container-fluid,
+.konten-wrapper,
+.konten-wrapper > .col-md-8
+{
+	padding: 0;
+}
+
+.site-title {
+	font-size: 4em;
+	margin: 10px 0;
+	font-weight: bold;
+	font-family: Times;
+}
+
+.site-description {
+	margin: 10px 0;
+	font-family: Times;
+}
+
+.slider {
+	min-height: 400px;
+	margin-bottom: 5px;
+}
+
+.konten-wrapper {
+	min-height: 325px;
+}
+
+.post {
+	border-bottom: 1px solid #ddd;
+	margin-bottom: 30px;
+}
+
+.post-title, .post-meta, .post-content {
+	padding-right: 25px;
+}
+
+.post-title > .col-sm-12 > a >  h2,
+.post-title > .col-sm-12 > h2 {
+	font-weight: bold;
+	margin-top: 0;
+}
+
+.post-title > .col-sm-12 > a {
+	text-decoration: none;
+	color: #444;
+}
+
+.post-title > .col-sm-12 > a:hover {
+	color: #111;
+}
+
+.post-title > .col-sm-12 > span {
+	font-size: 2em;
+	font-weight: bold;
+	color: #111;
+}
+
+.post-meta > .col-sm-3 {
+	padding: 10px 14px;
+	font-size: 0.8em;
+	color: #008000;
+}
+
+.post-content {
+	background-color: #FFF;
+	text-align: justify;
+	margin-bottom: 15px;
+}
+
+.post-detail > .post-content .image {
+	text-align: center;
+}
+
+.post-detail > .post-content .image img {
+	margin-top: 15px;
+	margin-bottom: 25px;
+	width: 75%;
+	height: 350px;
+}
+
+.footer {
+	background-color: #008000;
+}
+
+.footer-upper {
+	min-height: 250px;
+	color: #FFF;
+	margin-bottom: 20px;
+}
+
+.post-content > .excerpt > img {
+	float: left;
+	width: 25%;
+	height: 125px;
+	margin-right: 10px;
+}
+
+.footer-upper > .container {
+	padding-right: 0px;
+	padding-left: 0px;
+}
+
+.footer-upper > .container > .col-md-4 > .page-header {
+	border-bottom: 2px solid #fff;
+}
+
+.footer-bottom {
+	background-color:#004D00;
+}
+
+.footer-bottom > .col-md-12 {
+	text-align: center;
+}
+
+.centered {
+	margin: 0 auto;
+	background-color: #ddd;
+}
+
+.clear {
+	clear: both;
+	margin: 20px 0;
+}
+
+.copy {
+	color: #FFF;
+}
+
+.headlines-container {
+	display: inline;
+}
+
+.headlines {
+	height: 40px;
+}
+.headlines > li {
+	list-style: none;
+	width: 550px;
+}
+
+.headlines > li > a {
+	line-height: 50px;
+	text-decoration: none;
+	color: #FFF;
+}
+
+.headlines > li > a:hover {
+	text-decoration: underline;
+}
+
+.dropdown-search {
+	background-color: #222222;
+}
+
+.footer-upper a {
+	color: #FFF;
+	text-decoration: none;
+}
+
+.footer-upper a:hover {
+	text-decoration: underline;
+}
+
+.news-list img {
+	height: 75px;
+	width: 100px;
+	float: left;
+	margin-right: 15px;
+}
+
+.news-list {
+	list-style: none;
+	padding: 0;
+}
+
+.news-list > li {
+	min-height: 85px;
+	margin-bottom: 10px;
+	padding-top: 4px;
+	padding-left: 10px;
+	border-bottom: 2px dotted #FFF;
+}
+
+.news-list > li:hover {
+	background-color: #004D00;
+}
+
+.news-list > li > a {
+	font-size: 1.1em;
+}
+
+.news-list > li > p {
+	font-size: 0.8em;
+	color: #90EE90;
+}
+
+.nav-link > li > a:hover,
+.nav-link > li > a:focus,
+.nav-link > li.active {
+	background-color: #008000;
+}
+
+.nav-link > li > a:hover {
+	text-decoration: underline;
+}
+
+.about > .post-title > .col-sm-12 {
+	text-align: center;
+}
+
+.kategori > h3 {
+	margin-top: 10px;
+}
+
+.sidebar {
+	border-left: 1px solid #E6E6E6;
+}
+
+.sidebar-item > .page-header {
+	border-bottom: 2px solid black;
+	padding-top: 5px;
+}
+
+.sidebar-item > .news-list > li {
+	border-bottom: 1px solid #E6E6E6;
+}
+
+.sidebar-item > .news-list > li:hover {
+	background-color: #FFF;
+}
+
+.sidebar-item > .news-list > li > p,
+.sidebar-item > .news-list > li > p > a {
+	color: #bbb;
+}
+
+.sidebar-item > .news-list > li > a {
+	color: #111;
+}
+
+.nav-kat > li > a {
+	color: #000;
+	padding: 12px 15px;
+	border-bottom: 1px solid #ddd;
+}
+
+.nav-kat > li > a > .badge {
+	background-color: #ddd;
+	color: #333;
+}
+
+.nav-kat > li.active > a > .badge {
+	background-color: #fff;
+	color: #008000;
+}
+
+.nav-kat > li.active > a,
+.nav-kat > li.active > a:hover {
+	background-color: #008000;
+	color: #fff;
+	border-bottom: 1px solid #006600;
+}
+.author {
+	min-height: 175px;
+	border-bottom: 1px solid #E6E6E6;
+	margin-bottom: 20px;
+}
+
+.author-name{
+	text-transform: uppercase;
+	font-weight: bold;
+	color: #222;
+}
+
+.author-img {
+	float: left;
+	margin-right: 20px;
+}
+
+.not-found {
+	text-align: center;
+}
+
+.not-found > h1 {
+	font-size: 8em;
+}
+
+.panel-login {
+	margin-top:75px;
+}
+
+.navbar-bottom .navbar-nav > li > a:hover {
+	background: #222;
+}
+
+.navbar-bottom .navbar-nav > li.active > a,
+.navbar-bottom .navbar-nav > li.active > a:hover {
+	background: #008000;
+}
+.navbar-bottom .navbar-right > li > a:hover {
+	background: #000;
+}
+
+/* Sweep To Top */
+.hvr-sweep-to-top:before {
+  background: #008000;
+}
+
+.buku-tamu-item {
+	margin-bottom: 25px;
+}
+
+.buku-tamu-item h4 {
+	font-weight: bold;
+}
+#snackbar {
+    visibility: hidden;
+    min-width: 250px;
+    margin-left: -125px;
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    border-radius: 2px;
+    padding: 16px;
+    position: fixed;
+    z-index: 1;
+    left: 50%;
+    bottom: 30px;
+    font-size: 17px;
+}
+#snackbar.show {
+    visibility: visible;
+    -webkit-animation: fadein 0.5s, fadeout 0.5s 2.5s;
+    animation: fadein 0.5s, fadeout 0.5s 2.5s;
+}
+@-webkit-keyframes fadein {
+    from {bottom: 0; opacity: 0;}
+    to {bottom: 30px; opacity: 1;}
+}
+@keyframes fadein {
+    from {bottom: 0; opacity: 0;}
+    to {bottom: 30px; opacity: 1;}
+}
+@-webkit-keyframes fadeout {
+    from {bottom: 30px; opacity: 1;}
+    to {bottom: 0; opacity: 0;}
+}
+@keyframes fadeout {
+    from {bottom: 30px; opacity: 1;}
+    to {bottom: 0; opacity: 0;}
+}
+
+/* Show the snackbar when clicking on a button (class added with JavaScript) */
+.show {
+    visibility: visible !important; /* Show the snackbar */
+
+/* Add animation: Take 0.5 seconds to fade in and out the snackbar.
+However, delay the fade out process for 2.5 seconds */
+    -webkit-animation: fadein 0.5s, fadeout 0.5s 2.5s;
+    animation: fadein 0.5s, fadeout 0.5s 2.5s;
+}
+
+/* Animations to fade the snackbar in and out */
+@-webkit-keyframes fadein {
+    from {bottom: 0; opacity: 0;}
+    to {bottom: 30px; opacity: 1;}
+}
+
+@keyframes fadein {
+    from {bottom: 0; opacity: 0;}
+    to {bottom: 30px; opacity: 1;}
+}
+
+@-webkit-keyframes fadeout {
+    from {bottom: 30px; opacity: 1;}
+    to {bottom: 0; opacity: 0;}
+}
+
+@keyframes fadeout {
+    from {bottom: 30px; opacity: 1;}
+    to {bottom: 0; opacity: 0;}
+}
+
+/* Override Bootstrap navbar-inverse to green theme */
+.navbar-inverse {
+	background-color: #008000;
+	border-color: #006600;
+}
+
+.navbar-inverse .navbar-brand {
+	color: #fff;
+}
+
+.navbar-inverse .navbar-brand:hover,
+.navbar-inverse .navbar-brand:focus {
+	color: #c9f1c9;
+	background-color: transparent;
+}
+
+.navbar-inverse .navbar-nav > li > a {
+	color: #fff;
+}
+
+.navbar-inverse .navbar-nav > li > a:hover,
+.navbar-inverse .navbar-nav > li > a:focus {
+	color: #c9f1c9;
+	background-color: transparent;
+}
+
+.navbar-inverse .navbar-nav > .active > a,
+.navbar-inverse .navbar-nav > .active > a:hover,
+.navbar-inverse .navbar-nav > .active > a:focus {
+	color: #fff;
+	background-color: #004d00;
+}
+
+.navbar-inverse .navbar-nav > .disabled > a,
+.navbar-inverse .navbar-nav > .disabled > a:hover,
+.navbar-inverse .navbar-nav > .disabled > a:focus {
+	color: #888;
+	background-color: transparent;
+}
+
+.navbar-inverse .navbar-toggle {
+	border-color: #006600;
+}
+
+.navbar-inverse .navbar-toggle:hover,
+.navbar-inverse .navbar-toggle:focus {
+	background-color: #004d00;
+}
+
+.navbar-inverse .navbar-toggle .icon-bar {
+	background-color: #fff;
+}
+
+.navbar-inverse .navbar-collapse,
+.navbar-inverse .navbar-form {
+	border-color: #006600;
+}
+
+.navbar-inverse .navbar-nav > .open > a,
+.navbar-inverse .navbar-nav > .open > a:hover,
+.navbar-inverse .navbar-nav > .open > a:focus {
+	color: #fff;
+	background-color: #004d00;
+}
+
+/* Override all Bootstrap blue link colors to green */
+a {
+	color: #008000;
+}
+
+a:focus,
+a:hover {
+	color: #004d00;
+}
+
+/* Override text-primary class */
+.text-primary {
+	color: #008000 !important;
+}
+
+a.text-primary:focus,
+a.text-primary:hover {
+	color: #004d00 !important;
+}
+
+/* Override primary buttons */
+.btn-primary {
+	background-color: #008000;
+	border-color: #006600;
+	color: #fff;
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active,
+.btn-primary.active {
+	background-color: #004d00;
+	border-color: #003300;
+}
+
+/* Override pagination */
+.pagination > li > a,
+.pagination > li > span {
+	color: #008000;
+}
+
+.pagination > li > a:focus,
+.pagination > li > a:hover,
+.pagination > li > span:focus,
+.pagination > li > span:hover {
+	color: #004d00;
+	background-color: #eee;
+}
+
+.pagination > .active > a,
+.pagination > .active > a:focus,
+.pagination > .active > a:hover,
+.pagination > .active > span,
+.pagination > .active > span:focus,
+.pagination > .active > span:hover {
+	background-color: #008000;
+	border-color: #008000;
+}
+
+/* Override active list items and pills */
+.nav-pills > li.active > a,
+.nav-pills > li.active > a:focus,
+.nav-pills > li.active > a:hover {
+	background-color: #008000;
+}
+
+.list-group-item.active,
+.list-group-item.active:focus,
+.list-group-item.active:hover {
+	background-color: #008000;
+	border-color: #008000;
+}
+
+/* Override labels */
+.label-primary {
+	background-color: #008000;
+}
+
+/* Override panels */
+.panel-primary {
+	border-color: #008000;
+}
+
+.panel-primary > .panel-heading {
+	background-color: #008000;
+	border-color: #008000;
+}
+
+/* Override nav-tabs active */
+.nav-tabs > li.active > a,
+.nav-tabs > li.active > a:focus,
+.nav-tabs > li.active > a:hover {
+	color: #008000;
+}
+
+/* Override progress bars */
+.progress-bar {
+	background-color: #008000;
+}
+
+/* Override dropdown active */
+.dropdown-menu > .active > a,
+.dropdown-menu > .active > a:focus,
+.dropdown-menu > .active > a:hover {
+	background-color: #008000;
+}
+
+/* Override alerts and badges */
+.badge {
+	background-color: #008000;
+}
+
+/* Styling untuk dropdown menu fitur masjid */
+.navbar-inverse .navbar-nav .dropdown-menu {
+	background-color: #006600;
+	border-color: #004d00;
+}
+
+.navbar-inverse .navbar-nav .dropdown-menu > li > a {
+	color: #fff;
+}
+
+.navbar-inverse .navbar-nav .dropdown-menu > li > a:hover,
+.navbar-inverse .navbar-nav .dropdown-menu > li > a:focus {
+	color: #c9f1c9;
+	background-color: #004d00;
+}
+
+.navbar-inverse .navbar-nav .dropdown-menu > .active > a,
+.navbar-inverse .navbar-nav .dropdown-menu > .active > a:hover,
+.navbar-inverse .navbar-nav .dropdown-menu > .active > a:focus {
+	color: #fff;
+	background-color: #004d00;
+}
+
+.navbar-inverse .navbar-nav .dropdown-menu .divider {
+	background-color: #003d00;
+}
+
+.navbar-inverse .navbar-nav > .open > .dropdown-toggle,
+.navbar-inverse .navbar-nav > .open > .dropdown-toggle:hover,
+.navbar-inverse .navbar-nav > .open > .dropdown-toggle:focus {
+	color: #c9f1c9;
+	background-color: #004d00;
+}
+
+.dropdown-toggle .caret {
+	border-top-color: #fff;
+	border-bottom-color: #fff;
+}
+
+.navbar-inverse .navbar-nav > .open > .dropdown-toggle .caret {
+	border-top-color: #c9f1c9;
+	border-bottom-color: #c9f1c9;
+}
+
+/* Icon styling dalam menu */
+.navbar-nav .dropdown-menu i {
+	margin-right: 8px;
+	width: 18px;
+}

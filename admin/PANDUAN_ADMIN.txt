@@ -1,0 +1,223 @@
+<?php
+/**
+ * PANDUAN ADMIN PANEL - FITUR MASJID
+ * File: admin/PANDUAN.txt
+ */
+?>
+
+═════════════════════════════════════════════════════════════════════════════════
+                    🟢 PANDUAN ADMIN PANEL - FITUR MASJID 🟢
+═════════════════════════════════════════════════════════════════════════════════
+
+AKSES ADMIN PANEL:
+→ Lokasi: http://localhost/berita/admin/
+→ Login menggunakan username & password admin
+→ Atau klik link "Admin" di halaman login
+
+═════════════════════════════════════════════════════════════════════════════════
+📊 DASHBOARD ADMIN
+═════════════════════════════════════════════════════════════════════════════════
+
+File: admin/masjid-dashboard.php
+
+FITUR:
+✓ Lihat statistik semua fitur masjid
+✓ Ringkasan keuangan bulan ini  
+✓ Total donasi terkumpul
+✓ Menu akses cepat ke semua modul
+
+═════════════════════════════════════════════════════════════════════════════════
+🕐 KELOLA WAKTU SHOLAT
+═════════════════════════════════════════════════════════════════════════════════
+
+File: admin/waktu-sholat-admin.php
+
+FITUR:
+✓ Edit waktu sholat untuk setiap hari
+✓ Update otomatis sesuai jadwal lokal
+✓ 5 waktu sholat: Subuh, Dzuhur, Ashar, Magrib, Isya
+
+CARA MENGGUNAKAN:
+1. Klik "Waktu Sholat" dari dashboard
+2. Klik "Edit" pada hari yang ingin diubah
+3. Sesuaikan waktu untuk setiap sholat
+4. Klik "Simpan"
+
+═════════════════════════════════════════════════════════════════════════════════
+👥 KELOLA STRUKTUR PENGURUS
+═════════════════════════════════════════════════════════════════════════════════
+
+File: admin/pengurus-admin.php
+
+FITUR:
+✓ Tambah pengurus baru
+✓ Edit profil pengurus
+✓ Hapus pengurus yang sudah tidak aktif
+✓ Atur urutan tampilan
+✓ Periode jabatan (tahun awal - akhir)
+
+CARA MENGGUNAKAN:
+1. Isi form "Tambah Pengurus Baru" 
+2. Input: Jabatan, Nama, Nomor HP, Periode, Deskripsi
+3. Klik "Tambah"
+4. Edit atau Hapus dari tabel daftar pengurus
+
+═════════════════════════════════════════════════════════════════════════════════
+🏢 KELOLA DENAH MASJID
+═════════════════════════════════════════════════════════════════════════════════
+
+File: admin/denah-admin.php
+
+FITUR:
+✓ Tambah ruangan baru
+✓ Edit informasi ruangan
+✓ Hapus ruangan
+✓ Input luas ruangan (m²) dan kapasitas
+
+CARA MENGGUNAKAN:
+1. Klik "Tambah Denah Baru"
+2. Input nama ruangan, luas, kapasitas
+3. Tambahkan deskripsi ruangan
+4. Klik "Tambah"
+5. Edit/hapus dari tabel daftar denah
+
+═════════════════════════════════════════════════════════════════════════════════
+📅 KELOLA JADWAL IMAM & KHUTBAH
+═════════════════════════════════════════════════════════════════════════════════
+
+File: admin/jadwal-imam-admin.php
+
+FITUR:
+✓ Tambah jadwal imam baru
+✓ Edit jadwal yang sudah ada
+✓ Hapus jadwal
+✓ Input untuk: Imam, Khutbah, Bilal, Pengganti
+✓ Lihat riwayat jadwal sebelumnya
+
+CARA MENGGUNAKAN:
+1. Klik "Tambah Jadwal Baru"
+2. Pilih tanggal dan waktu sholat
+3. Input nama untuk setiap peran (imam, khutbah, bilal, pengganti)
+4. Tambahkan catatan jika ada
+5. Klik "Tambah"
+
+═════════════════════════════════════════════════════════════════════════════════
+💰 KELOLA KEUANGAN MASJID
+═════════════════════════════════════════════════════════════════════════════════
+
+File: admin/keuangan-admin.php
+
+FITUR:
+✓ Catat pemasukan dan pengeluaran
+✓ Kategori transaksi (zakat, infaq, gaji, pemeliharaan, dll)
+✓ Filter by bulan dan tahun
+✓ Ringkasan: Total Masuk, Total Keluar, Saldo
+✓ Hapus transaksi yang salah
+
+CARA MENGGUNAKAN:
+1. Masuk form "Catat Transaksi Baru"
+2. Pilih jenis: Pemasukan atau Pengeluaran
+3. Input kategori, sumber/tujuan, jumlah
+4. Tambahkan keterangan/bukti
+5. Klik "Catat"
+6. Gunakan filter untuk melihat transaksi tertentu
+
+═════════════════════════════════════════════════════════════════════════════════
+🏗️ KELOLA PROGRES PEMBANGUNAN
+═════════════════════════════════════════════════════════════════════════════════
+
+File: admin/progres-admin.php
+
+FITUR:
+✓ Tambah proyek pembangunan/renovasi
+✓ Update persentase progress
+✓ Kelola anggaran vs realisasi
+✓ Status: Direncanakan, Dalam Proses, Selesai
+✓ Lihat timeline dengan visual progress bar
+
+CARA MENGGUNAKAN:
+1. Klik "Tambah Proyek Baru"
+2. Input nama proyek, deskripsi lengkap
+3. Set tanggal mulai, target selesai, anggaran
+4. Persentase awal 0% (nanti bisa diupdate)
+5. Klik "Tambah"
+6. Edit untuk update progress (% dan realisasi anggaran)
+7. Ubah status menjadi "Selesai" saat proyek selesai
+
+═════════════════════════════════════════════════════════════════════════════════
+👨‍👩‍👧‍👦 KELOLA FAMILY CORNER
+═════════════════════════════════════════════════════════════════════════════════
+
+File: admin/family-admin.php
+
+FITUR:
+✓ Buat kegiatan keluarga baru
+✓ Edit detail kegiatan
+✓ Hapus kegiatan
+✓ Kategori: Pendidikan, Kesehatan, Pemberdayaan, Rekreasi
+✓ Kelola kuota peserta
+✓ Status: Akan Datang, Sedang Berlangsung, Selesai
+
+CARA MENGGUNAKAN:
+1. Klik "Tambah Kegiatan Baru"
+2. Input nama kegiatan, kategori, deskripsi
+3. Set tanggal acara, jam mulai-selesai, lokasi
+4. Input kuota peserta dan biaya (jika ada)
+5. Input penanggung jawab dan nomor telepon
+6. Klik "Tambah"
+7. Edit untuk update status dan peserta
+
+═════════════════════════════════════════════════════════════════════════════════
+💚 KELOLA OPEN DONASI
+═════════════════════════════════════════════════════════════════════════════════
+
+File: admin/donasi-admin.php
+
+FITUR:
+✓ Buat campaign donasi baru
+✓ Edit campaign (nama, deskripsi, target, metode)
+✓ Hapus campaign
+✓ Lihat statistik donasi terkumpul
+✓ Monitor donasi pending verifikasi
+✓ Kategori: Pembangunan, Sosial, Pendidikan
+
+CARA MENGGUNAKAN:
+1. Klik "Buat Campaign Donasi Baru"
+2. Input nama campaign, deskripsi lengkap
+3. Set kategori dan target donasi (Rp)
+4. Input metode pembayaran (pisahkan dengan koma)
+5. Input penanggung jawab dan kontak
+6. (Opsional) Tambah link publikasi
+7. Klik "Buat Campaign"
+8. Edit untuk mengubah status (aktif/selesai/ditutup)
+
+═════════════════════════════════════════════════════════════════════════════════
+⚙️ TIPS PENTING
+═════════════════════════════════════════════════════════════════════════════════
+
+✓ SELALU BACKUP DATA: Sebelum hapus, pastikan data sudah disimpan/backup
+✓ UPDATE RUTIN: Update jadwal imam, waktu sholat, dan kegiatan secara berkala
+✓ VERIFIKASI DONASI: Cek donasi pending dan verifikasikan sebelum dicatat
+✓ KATEGORI KONSISTEN: Gunakan kategori yang sama untuk memudahkan filtering
+✓ KONTAK VALID: Pastikan nomor HP/telepon valid untuk komunikasi
+✓ FORMAT TANGGAL: Gunakan format DD-MM-YYYY untuk konsistensi
+
+═════════════════════════════════════════════════════════════════════════════════
+🔒 KEAMANAN
+═════════════════════════════════════════════════════════════════════════════════
+
+✓ Jangan bagikan login admin ke orang lain
+✓ Gunakan password yang kuat dan sulit ditebak
+✓ Logout setelah selesai menggunakan admin panel
+✓ Hindari menggunakan komputer publik untuk akses admin
+✓ Hati-hati saat menghapus data - tidak bisa dipulihkan
+
+═════════════════════════════════════════════════════════════════════════════════
+📞 BANTUAN & SUPPORT
+═════════════════════════════════════════════════════════════════════════════════
+
+Jika ada masalah atau pertanyaan, hubungi pengembang website atau tim IT Masjid.
+
+═════════════════════════════════════════════════════════════════════════════════
+Selamat menggunakan Admin Panel! 🟢
+═════════════════════════════════════════════════════════════════════════════════
